@@ -80,7 +80,10 @@
   .kv{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
   .kv span{border:1px solid var(--line-2);padding:4px 10px;font-size:10.5px;letter-spacing:.18em;color:var(--ink-dim)}
 
-  .files{display:flex;flex-direction:column;gap:9px;margin-top:20px;width:100%;max-width:560px}
+  .files{display:flex;flex-direction:column;gap:14px;margin-top:20px;width:100%;max-width:560px}
+  .fitem{display:flex;flex-direction:column;gap:7px}
+  .fnote{font-size:10.5px;letter-spacing:.13em;line-height:1.55;color:var(--ink-mute);
+    margin:0;padding-left:9px;border-left:2px solid var(--line-2);max-width:56ch}
   .file{display:flex;align-items:center;gap:13px;padding:15px 14px;border:1px solid var(--line-2);background:#080000;transition:.15s;text-align:left;width:100%;text-decoration:none;border-radius:3px}
   .file:hover{border-color:var(--ink);background:#150202}
   .file:hover .dl{color:var(--ink);border-color:var(--ink);box-shadow:0 0 16px #ff000040}
@@ -233,22 +236,32 @@
     <section id="download">
       <div class="eyebrow">download</div>
       <h1>take it.</h1>
-      <p class="dim">tap a file to download. install as a userscript, then open kirka.io.</p>
+      <p class="dim">mobile: install the script, then the lever, then open kirka.io. pc: unzip, load unpacked.</p>
       <div class="files">
-        <a class="file" href="example 1.txt" download>
-          <span class="fname">example 1.txt<span class="fsub">larp v5 · userscript</span></span>
-          <span class="dl" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6v8.2"/><path d="M4.6 6.6 8 10l3.4-3.4"/><path d="M2.2 11.6v1.6a1.4 1.4 0 0 0 1.4 1.4h8.8a1.4 1.4 0 0 0 1.4-1.4v-1.6"/></svg></span>
-        </a>
-        <a class="file" href="example 2.txt" download>
-          <span class="fname">example 2.txt<span class="fsub">larp v5 · userscript (alt)</span></span>
-          <span class="dl" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6v8.2"/><path d="M4.6 6.6 8 10l3.4-3.4"/><path d="M2.2 11.6v1.6a1.4 1.4 0 0 0 1.4 1.4h8.8a1.4 1.4 0 0 0 1.4-1.4v-1.6"/></svg></span>
-        </a>
-        <a class="file" href="Example1.zip" download>
-          <span class="fname">Example1.zip<span class="fsub">larp switch · bundle</span></span>
-          <span class="dl" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6v8.2"/><path d="M4.6 6.6 8 10l3.4-3.4"/><path d="M2.2 11.6v1.6a1.4 1.4 0 0 0 1.4 1.4h8.8a1.4 1.4 0 0 0 1.4-1.4v-1.6"/></svg></span>
-        </a>
+        <div class="fitem">
+          <a class="file" href="LARP_LEGACY.txt" download>
+            <span class="fname">LARP_LEGACY.txt<span class="fsub">larp v5 · userscript · mobile</span></span>
+            <span class="dl" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6v8.2"/><path d="M4.6 6.6 8 10l3.4-3.4"/><path d="M2.2 11.6v1.6a1.4 1.4 0 0 0 1.4 1.4h8.8a1.4 1.4 0 0 0 1.4-1.4v-1.6"/></svg></span>
+          </a>
+        </div>
+
+        <div class="fitem">
+          <p class="fnote">required on mobile — this is the button that turns the menu on and off. on pc you can just press f8 instead.</p>
+          <a class="file" href="LARP%20LEVER.txt" download>
+            <span class="fname">LARP LEVER.txt<span class="fsub">f8 button · tap toggle · mobile</span></span>
+            <span class="dl" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6v8.2"/><path d="M4.6 6.6 8 10l3.4-3.4"/><path d="M2.2 11.6v1.6a1.4 1.4 0 0 0 1.4 1.4h8.8a1.4 1.4 0 0 0 1.4-1.4v-1.6"/></svg></span>
+          </a>
+        </div>
+
+        <div class="fitem">
+          <p class="fnote">required for pc — if you opened this site on mobile by mistake, this is the one you actually want. download it, unzip it on your computer.</p>
+          <a class="file" href="https://drive.google.com/uc?export=download&amp;id=17CS6djWFjwxtGxLLi-Eg_64tDclzEHsf">
+            <span class="fname">Example1.zip<span class="fsub">chrome extension · load unpacked · pc</span></span>
+            <span class="dl" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6v8.2"/><path d="M4.6 6.6 8 10l3.4-3.4"/><path d="M2.2 11.6v1.6a1.4 1.4 0 0 0 1.4 1.4h8.8a1.4 1.4 0 0 0 1.4-1.4v-1.6"/></svg></span>
+          </a>
+        </div>
       </div>
-      <p class="note">files live next to this page · swap the names any time</p>
+      <p class="note">userscripts: if the link opens as text, copy all of it into your manager. extension: unzip, then chrome://extensions → developer mode → load unpacked → pick the folder.</p>
     </section>
 
     <section id="showcase">
